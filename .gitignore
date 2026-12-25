@@ -1,0 +1,28 @@
+# Datasets & archives
+*.zip
+cuhk_data/
+aligned_data/
+data/
+
+# Model checkpoints & outputs
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+realistic_output*.png
+
+# Jupyter & Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local planning notes
+docs/superpowers/
